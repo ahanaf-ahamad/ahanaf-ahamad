@@ -19,10 +19,6 @@
 
 ## 👋 Hello, I'm Ahanaf
 
-<table>
-<tr>
-<td width="55%" valign="top">
-
 I am a **Full-Stack Developer** based in **Dhaka, Bangladesh**, passionate about building polished, responsive, and accessible digital products.
 
 I turn ideas into usable experiences with clean interfaces, reliable APIs, thoughtful motion, and practical automation. My goal is software that feels fast, clear, and genuinely useful.
@@ -35,14 +31,9 @@ I turn ideas into usable experiences with clean interfaces, reliable APIs, thoug
 | 🧭 **Style** | Detail-oriented, curious, always improving |
 | 📍 **Location** | Dhaka, Bangladesh 🇧🇩 |
 
-</td>
-<td width="45%" valign="top" align="center">
-
-<img src="assets/terminal.svg" width="100%" alt="Animated terminal: whoami, focus and commit" />
-
-</td>
-</tr>
-</table>
+<div align="center">
+  <img src="assets/terminal.svg" width="760" alt="Animated terminal: whoami, focus and commit" />
+</div>
 
 > *I build from the interface to the API, and I care about the details in between.*
 
