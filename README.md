@@ -1,366 +1,139 @@
-# Ahanaf Ahamad — Developer Portfolio
-
 <div align="center">
 
-**Full-stack developer portfolio with cinematic scroll storytelling, 3D-style motion, pixel morphing, kinetic typography, and a red-on-black visual system.**
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&text=Ahanaf%20Ahamad&fontSize=52&fontAlignY=35&color=0:090909,100:EF4444&fontColor=FFFFFF&desc=Full-Stack%20Developer%20%7C%20Aspiring%20AI%20Engineer&descAlignY=57&descSize=18&animation=fadeIn" width="100%" alt="Ahanaf Ahamad - Full-Stack Developer and Aspiring AI Engineer" />
 
-[![React](https://img.shields.io/badge/React-18-ef4444?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-991b1b?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Vite](https://img.shields.io/badge/Vite-6-ef4444?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-111111?style=for-the-badge&logo=tailwindcss&logoColor=ef4444)](https://tailwindcss.com/)
-[![License](https://img.shields.io/badge/License-MIT-111111?style=for-the-badge)](LICENSE)
+<a href="https://github.com/ahanaf-ahamad">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=EF4444&center=true&vCenter=true&width=700&lines=I+build+modern+web+experiences;I+turn+ideas+into+fast+interfaces;Exploring+AI-powered+applications;React+%2B+Node.js+%2B+Python" alt="Animated developer introduction" />
+</a>
+
+[![Profile Views](https://komarev.com/ghpvc/?username=ahanaf-ahamad&style=for-the-badge&color=ef4444&label=PROFILE+VIEWS)](https://github.com/ahanaf-ahamad)
+[![GitHub followers](https://img.shields.io/github/followers/ahanaf-ahamad?style=for-the-badge&logo=github&label=FOLLOWERS&color=111111&labelColor=7f1d1d)](https://github.com/ahanaf-ahamad?tab=followers)
+[![Email](https://img.shields.io/badge/EMAIL-Let's_Connect-ef4444?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahanafahamad2012@gmail.com)
 
 </div>
 
 ---
 
-## Portfolio
+## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" /> Hello, I'm Ahanaf
 
-| | |
-|---|---|
-| **Name** | Ahanaf Ahamad |
-| **Role** | Full-Stack Developer & Aspiring AI Engineer |
-| **Location** | Dhaka, Bangladesh |
-| **Email** | [ahanafahamad2012@gmail.com](mailto:ahanafahamad2012@gmail.com) |
-| **GitHub** | [github.com/ahanaf-ahamad](https://github.com/ahanaf-ahamad) |
-| **Availability** | Open to full-time roles |
+I am a **Full-Stack Developer** based in **Dhaka, Bangladesh**, passionate about building polished, responsive, and accessible digital products.
 
----
+I enjoy turning ideas into usable experiences with clean interfaces, reliable APIs, thoughtful motion, and practical automation. My goal is to create software that feels fast, clear, and genuinely useful.
 
-## Experience Highlights
-
-- Building responsive, accessible interfaces with **React**, **TypeScript**, **JavaScript**, and **Tailwind CSS**
-- Creating server-side applications and APIs with **Node.js** and **Express**
-- Developing browser automation workflows with **Cheerio**, **Puppeteer**, and **Playwright**
-- Building polished interaction and motion systems with **GSAP** and **Swiper**
-- Exploring Python, intelligent automation, and AI-powered application experiences
-- Applying performance, responsive layout, reduced-motion, and semantic HTML practices
+- **Focus:** modern web applications and AI-powered experiences
+- **Strength:** React, TypeScript, Node.js, and expressive UI engineering
+- **Learning:** Python, intelligent automation, and 3D-inspired interactions
+- **Working style:** detail-oriented, curious, and committed to continuous improvement
 
 ---
 
-## Visual System
-
-The interface uses a restrained **charcoal, near-black, and signal-red** palette.
-
-| Token | Purpose | Value |
-|---|---|---|
-| Canvas | Main background | `#090909` / dark OKLCH |
-| Surface | Cards and elevated elements | `#111111`–`#2A0808` |
-| Accent | Primary actions and highlights | `#EF4444` |
-| Deep red | Gradients and secondary emphasis | `#7F1D1D` |
-| Copy | Main text | `#FFFFFF` |
-| Muted copy | Secondary text | Soft gray / red-gray |
-
-The visual direction combines editorial typography, crimson lighting, minimal geometry, and cinematic framing.
-
----
-
-## 3D and Animation Architecture
-
-The experience is an original, dependency-light motion composition built in React and CSS.
-
-### Scroll scenes
-
-1. **Pixel introduction**
-   - A pixel paper-plane animation enters from the left
-   - Icon slots spring into position
-   - Character slots morph from pixel icons into headline letters
-   - Eight visual cards rise into a balanced opening composition
-
-2. **Interactive scatter stage**
-   - The hero headline exits smoothly
-   - Cards disperse across the viewport
-   - Collision-aware positioning keeps key text areas clear
-   - A new two-line headline appears with staggered word reveals
-
-3. **Rotating card fan**
-   - Cards gather into an animated fan
-   - Scroll progress controls fan position and rotation
-   - Circular wrapping allows cards to pass from edge to edge
-
-4. **Red-sky device dive**
-   - The inline device chip expands into a full-screen composition
-   - The device tilts in 3D using perspective transforms
-   - A screen-region zoom creates a cinematic dive
-   - The scene eases to black for the next chapter
-
-5. **Kinetic text sequence**
-   - Long-form copy moves horizontally through a pinned stage
-   - Individual characters tumble into alignment
-   - Letters respond to scroll position and arrival distance
-   - Color words, stickers, icons, and decorative marks provide rhythm
-
-6. **Skill cards**
-   - Skill cards rise from the black stage
-   - Perspective and rotation create a tactile stack
-   - Earlier cards exit to make room for later cards
-
-### Motion engineering
-
-- `requestAnimationFrame` drives scroll-rendered scene state
-- Scroll progress is eased and lerped for fluid movement
-- `ResizeObserver` recalculates layout for viewport changes
-- `IntersectionObserver` pauses work outside the viewport
-- `transform`, `opacity`, `filter`, and `clip` are used for composed motion
-- No WebGL dependency is required for the main visual experience
-- Reduced-motion preferences replace animations with stable states
-
-### Components referenced for interaction patterns
-
-Implementation patterns were informed by established React and motion ecosystem conventions:
-
-- [React documentation](https://react.dev/)
-- [WAI-ARIA patterns](https://www.w3.org/WAI/ARIA/apg/)
-- [MDN Intersection Observer](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API)
-- [MDN Resize Observer](https://developer.mozilla.org/en-US/docs/Web/API/ResizeObserver)
-- [MDN prefers-reduced-motion](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion)
-- [GSAP](https://gsap.com/) — advanced motion and timeline patterns
-- [Swiper](https://swiperjs.com/) — touch-friendly carousel interaction patterns
-- [react-three-fiber](https://docs.pmnd.rs/react-three-fiber/getting-started/introduction) — optional path for future WebGL scenes
-- [Drei](https://github.com/pmndrs/drei) — optional reusable 3D primitives
-
----
-
-## Navigation
-
-The navigation includes:
-
-- **Home** — animated introduction
-- **Work** — kinetic work statement
-- **Skills** — animated skill cards
-- **GitHub** — opens `https://github.com/ahanaf-ahamad` in a new tab
-- **Say hello** — opens the configured email address
-
-On mobile, text in the GitHub button is reduced to a GitHub icon while all interactions remain available.
-
----
-
-## Technology
-
-| Area | Technology |
-|---|---|
-| Framework | React 18 |
-| Language | TypeScript 5 |
-| Build tool | Vite 6 |
-| Styling | Tailwind CSS 4 + scoped component CSS |
-| Scroll motion | Native JavaScript animation loop |
-| Responsiveness | CSS grid, flexbox, clamp(), ResizeObserver |
-| Accessibility | Semantic sections, aria labels, reduced-motion support |
-
-No UI component library or 3D/WebGL dependency is bundled in the core experience.
-
----
-
-## Project Structure
+## 🧠 About My Work
 
 ```text
-.
-├── public/
-│   ├── favicon.ico or favicon.svg
-│   └── project-*.webp
-├── src/
-│   ├── App.tsx
-│   ├── main.tsx
-│   ├── index.css
-│   └── components/
-│       └── ui/
-│           └── glyph-fan-motion-template.tsx
-├── index.html
-├── package.json
-├── vite.config.ts
-└── README.md
+UI Engineering  ███████████████████░  90%
+Frontend         ███████████████████░  88%
+Backend APIs     ████████████████░░░  78%
+Automation       ███████████████░░░░  72%
+AI / Python      ████████████░░░░░░░  68%
 ```
+
+> I build from the interface to the API, and I care about the details in between.
 
 ---
 
-## Getting Started
+## 🛠️ Tech Stack
 
-### Requirements
+### Languages
 
-- Node.js 20 or newer
-- npm 10 or newer
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=3776AB)
+![HTML5](https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=1572B6)
 
-### Installation
+### Frontend
 
-```bash
-npm install
-```
+![React](https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-111111?style=for-the-badge&logo=vite&logoColor=646CFF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-111111?style=for-the-badge&logo=tailwindcss&logoColor=38B2AC)
+![GSAP](https://img.shields.io/badge/GSAP-111111?style=for-the-badge&logo=greensock&logoColor=88CE02)
 
-### Development
+### Backend & Data
 
-```bash
-npm run dev
-```
+![Node.js](https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=339933)
+![Express](https://img.shields.io/badge/Express-111111?style=for-the-badge&logo=express&logoColor=FFFFFF)
+![MySQL](https://img.shields.io/badge/MySQL-111111?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![MongoDB](https://img.shields.io/badge/MongoDB-111111?style=for-the-badge&logo=mongodb&logoColor=47A248)
 
-Open `http://localhost:5173`.
+### Tools & Automation
 
-### Type checking
-
-```bash
-npm run typecheck
-```
-
-### Production build
-
-```bash
-npm run build
-```
-
-The optimized static deployment is generated in `dist/`.
-
-### Production preview
-
-```bash
-npm run preview -- --host 0.0.0.0 --port 4173
-```
-
-Open `http://localhost:4173`.
+![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=FFFFFF)
+![VS Code](https://img.shields.io/badge/VS_Code-111111?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
+![Docker](https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Playwright](https://img.shields.io/badge/Playwright-111111?style=for-the-badge&logo=playwright&logoColor=45BA4B)
+![Puppeteer](https://img.shields.io/badge/Puppeteer-111111?style=for-the-badge&logo=puppeteer&logoColor=40B5A4)
 
 ---
 
-## Configuration
-
-The portfolio is configured in `src/App.tsx`:
-
-```tsx
-import GlyphFanMotionTemplate from "@/components/ui/glyph-fan-motion-template"
-
-export default function Portfolio() {
-  return (
-    <GlyphFanMotionTemplate
-      name="Ahanaf Ahamad"
-      headline="Full-Stack Developer"
-      email="ahanafahamad2012@gmail.com"
-      githubUrl="https://github.com/ahanaf-ahamad"
-    />
-  )
-}
-```
-
-### Component properties
-
-| Property | Default | Description |
-|---|---|---|
-| `name` | `"Ahanaf Ahamad"` | Name used across the portfolio |
-| `headline` | `"Full-Stack Developer"` | Pixel-morphing hero headline |
-| `email` | `""` | Email used by the “Say hello” action |
-| `githubUrl` | GitHub profile URL | Destination for the GitHub navigation button |
-| `height` | `"100svh"` | Height of one pinned scene |
-| `playIntro` | `true` | Enables the initial loading animation |
-| `assetBase` | Hosted template asset folder | Base URL for card, device, and glossy icon assets |
-| `className` | `""` | Optional additional root class |
-| `style` | `undefined` | Optional root style overrides |
-
----
-
-## Adding Project Images
-
-Use project screenshots rather than personal photos for the eight fan cards.
-
-Recommended image specification:
-
-| Setting | Recommendation |
-|---|---|
-| Format | WebP |
-| Aspect ratio | 3:4 |
-| Dimensions | 900 × 1200 px or 1200 × 1600 px |
-| File size | 150–350 KB when possible |
-| Content | Clear screenshot with a strong focal area |
-| Text | Avoid tiny interface text near the outer edge |
-
-Replace or add files under the active `assetBase` using:
-
-```text
-card-stairs.webp
-card-moon.webp
-card-tree.webp
-card-fold.webp
-card-field.webp
-card-window.webp
-card-spiral.webp
-card-dusk.webp
-```
-
-To use local assets, place files in `public/portfolio/` and set:
-
-```tsx
-<GlyphFanMotionTemplate
-  assetBase="/portfolio"
-  // ...
-/>
-```
-
-The same folder should contain `device.webp` and the `icon-*.webp` files.
-
----
-
-## Metadata
-
-Update the following in `index.html`:
-
-- Page title
-- Meta description
-- Author
-- Theme color
-- Open Graph title
-- Open Graph description
-- Favicon
-
-Before publishing, add a social preview image and a canonical URL.
-
----
-
-## Performance Checklist
-
-- Convert raster assets to WebP or AVIF
-- Keep project cards below approximately 300 KB
-- Use explicit image width and height attributes
-- Run only one pinned animation loop when the portfolio is visible
-- Avoid large, uncompressed PNGs
-- Use system fonts or limit custom font weights
-- Test low-powered mobile devices
-- Check LCP, INP, CLS, and total JavaScript size
-- Test the production build—not only the development server
-
----
-
-## Accessibility Checklist
-
-- Every meaningful image has descriptive alternative text
-- Navigation labels describe their destination
-- Motion respects `prefers-reduced-motion`
-- The page remains keyboard navigable
-- Interactive links have a visible hover and focus state
-- External links use `target="_blank"` with `rel="noreferrer"`
-- Heading hierarchy remains meaningful
-- Color combinations maintain sufficient text contrast
-
----
-
-## Deployment
-
-The project produces a static `dist/` directory and can be deployed to:
-
-- GitHub Pages
-- Cloudflare Pages
-- Netlify
-- Vercel
-- Any static hosting service
-
-For repository sub-path deployments, configure Vite’s `base` option in `vite.config.ts`.
-
----
-
-## License
-
-MIT License. See [LICENSE](LICENSE).
-
----
+## 🚀 Featured Repository
 
 <div align="center">
 
-Built with care by **Ahanaf Ahamad**.
+[![Portfolio Repository](https://github-readme-stats.vercel.app/api/pin/?username=ahanaf-ahamad&repo=ahanaf-ahamad&theme=transparent&hide_border=true&title_color=EF4444&icon_color=EF4444&text_color=CFCFCF)](https://github.com/ahanaf-ahamad/ahanaf-ahamad)
 
-[GitHub](https://github.com/ahanaf-ahamad) · [Email](mailto:ahanafahamad2012@gmail.com)
+</div>
+
+**Cinematic Developer Portfolio**
+
+A red-on-black portfolio experience with scroll storytelling, kinetic typography, pixel morphing, 3D-style motion, and a responsive fan-style project gallery.
+
+**Built with:** React · TypeScript · Vite · Tailwind CSS · Native Web APIs
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=ahanaf-ahamad&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&title_color=EF4444&icon_color=EF4444&text_color=CFCFCF" alt="GitHub statistics" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahanaf-ahamad&layout=compact&theme=transparent&hide_border=true&title_color=EF4444&text_color=CFCFCF" alt="Top programming languages" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ahanaf-ahamad&theme=dark&hide_border=true&background=00000000&ring=EF4444&fire=EF4444&currStreakLabel=EF4444" alt="GitHub contribution streak" />
+
+</div>
+
+---
+
+## 🎯 Current Focus
+
+- Building a consistent portfolio of production-minded projects
+- Improving component architecture and state management
+- Deepening backend and database skills
+- Exploring Python and applied artificial intelligence
+- Creating accessible motion and memorable interactions
+
+---
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=github&logoColor=EF4444)](https://github.com/ahanaf-ahamad)
+[![Email](https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:ahanafahamad2012@gmail.com)
+
+</div>
+
+Open to internships, junior/full-stack opportunities, collaborations, and meaningful open-source work.
+
+<div align="center">
+
+**“Build useful things. Learn deeply. Keep improving.”**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:090909,100:EF4444" width="100%" alt="" />
 
 </div>
