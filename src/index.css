@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-background: oklch(0.09 0.012 25);
+  --color-foreground: oklch(0.985 0.012 25);
+  --color-muted-foreground: oklch(0.68 0.055 25);
+  --color-border: oklch(0.28 0.09 25);
+  --color-primary: oklch(0.62 0.22 25);
+}
+
+.dark {
+  --color-background: oklch(0.09 0.012 25);
+  --color-foreground: oklch(0.985 0.012 25);
+  --color-muted-foreground: oklch(0.68 0.055 25);
+  --color-border: oklch(0.28 0.09 25);
+  --color-primary: oklch(0.62 0.22 25);
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+}
